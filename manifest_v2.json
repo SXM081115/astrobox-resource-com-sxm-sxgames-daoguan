@@ -1,0 +1,132 @@
+{
+  "item": {
+    "id": "com.sxm.sxgames.daoguan",
+    "restype": "quick_app",
+    "name": "一起来倒管",
+    "description": "《一起来倒管》是 SX 游戏世界的首款休闲益智游戏，通过巧妙倒水，将不同颜色的液体分类归位。支持全平台适配，覆盖跑道屏、圆屏、方屏，带来舒适的小屏操作体验。内置 30 道精品关卡与排位模式，支持离线游玩，更可通过 SX 排行榜参与周榜、月榜和总榜的角逐，挑战你的逻辑与速度！",
+    "preview": [
+      "media/01-两步倒水.webp",
+      "media/02-第十关解锁排位.webp",
+      "media/03-六瓶排位.webp",
+      "media/01-一起来倒管.webp",
+      "media/02-两步倒水.webp",
+      "media/03-三十关挑战.webp",
+      "media/04-最佳用时.webp",
+      "media/05-全平台适配.webp",
+      "media/06-离线游玩.webp",
+      "media/07-解锁排位.webp",
+      "media/08-六瓶排位.webp",
+      "media/09-排位得分.webp",
+      "media/10-三大榜单.webp"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cb3c3241faeaf2ef615a4341d9edb106.jpg",
+    "author": [
+      {
+        "name": "bandbbs_874728",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "SX游戏世界QQ群",
+      "url": "https://qm.qq.com/q/DBODwAP1Dy",
+      "icon": "article"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmrw6": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmb10": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmb10nfc": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmb10p": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmb11": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmb11nfc": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmb9": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmb9p": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmws4xring": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmws441": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmws4": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmws541": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    },
+    "xmws5": {
+      "version": "1.1.5",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
+      "versionCode": 7
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "SX排行榜"
+        }
+      ]
+    }
+  }
+}
