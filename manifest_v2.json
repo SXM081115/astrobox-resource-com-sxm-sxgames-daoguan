@@ -121,7 +121,7 @@
   "ext": {
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
-      "recommended": [
+      "required": [
         {
           "type": "plugin",
           "id": "SX排行榜"
