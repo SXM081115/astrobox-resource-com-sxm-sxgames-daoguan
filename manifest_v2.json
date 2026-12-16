@@ -37,10 +37,14 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7,
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
       "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
         {
           "version": "1.1.5",
           "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
@@ -48,77 +52,222 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmrw6": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmb10": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmb10p": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmb9": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmws4xring": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmws441": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmws4": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmws541": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     },
     "xmws5": {
-      "version": "1.1.5",
-      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.5.rpk",
-      "versionCode": 7
+      "version": "1.1.6",
+      "file_name": "downloads/com.sxm.sxgames.daoguan.release.1.1.6.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.1.6",
+          "content": "移除部分验证,优化用户体验"
+        },
+        {
+          "version": "1.1.5",
+          "content": "SX游戏世界 开山之作 \"一起来倒管”震撼发布!"
+        }
+      ]
     }
   },
   "ext": {
+    "forceUpdate": {
+      "version": "1.1.6",
+      "strategy": "prompt",
+      "reason": "移除部分验证,优化用户体验"
+    },
     "enableAstroBoxCreatorFeatures": true,
     "bundledResources": {
       "required": [
